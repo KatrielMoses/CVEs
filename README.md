@@ -78,6 +78,8 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-47090](./claude-hud/CVE-2026-47090.md) | claude-hud | Low | Terminal injection via OSC 8 hyperlinks using unsanitized cwd/branchUrl values |
 | [CVE-2026-47091](./claude-hud/CVE-2026-47091.md) | claude-hud | Medium | Path traversal via transcript_path allows arbitrary local file read |
 | [CVE-2026-47092](./claude-hud/CVE-2026-47092.md) | claude-hud | High | COMSPEC env var hijacking leads to arbitrary command execution on Windows |
+| [CVE-2026-161556](./multica/CVE-2026-161556.md) | multica | Critical | HTML preview in Multica Desktop reads local files and steals the account token |
+| [CVE-2026-161557](./multica/CVE-2026-161557.md) | multica | High | Issue rerun gives a run the identity of the issue creator, which opens their private agents |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
 
 ---
