@@ -108,6 +108,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-57531](./milkdown/CVE-2026-57531.md) | milkdown | Medium | DOM XSS on paste in the emoji plugin |
 | [CVE-2026-58123](./hermes-webui/CVE-2026-58123.md) | hermes-webui | Critical | Unauthenticated shell access via the terminal API |
 | [CVE-2026-68745](./cloudstack/CVE-2026-68745.md) | cloudstack | Important (Apache rating) | SAML2 signature check skipped when the IdP has no certificate |
+| [CVE-2026-149782](./apscheduler/CVE-2026-149782.md) | apscheduler | High | Pickled jobs run code in the scheduler if an attacker can write to the job store, no fixed release yet |
 | [CVE-2026-161556](./multica/CVE-2026-161556.md) | multica | Critical | HTML preview in Multica Desktop reads local files and steals the account token |
 | [CVE-2026-161557](./multica/CVE-2026-161557.md) | multica | High | Issue rerun gives a run the identity of the issue creator, which opens their private agents |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
