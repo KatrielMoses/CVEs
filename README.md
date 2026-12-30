@@ -53,7 +53,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 
 | Project | Stars | Findings | Status |
 |---------|-------|----------|--------|
-| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud), Claude Code statusline plugin | ~20k | 5 (2 High, 3 Medium) | CVEs assigned |
+| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud), statusline plugin | ~20k | 5 (2 High, 3 Medium) | CVEs assigned |
 | [tickstep/aliyunpan](https://github.com/tickstep/aliyunpan), Alibaba Cloud Drive CLI client | ~5k | 8 (2 Critical, 4 High, 2 Medium) | CVEs pending |
 | [nsf/gocode](https://github.com/nsf/gocode), Go autocompletion daemon for Vim/Neovim/Emacs | ~5k | 5 (2 Critical, 3 High) | CVEs pending |
 | [achristmascarl/rainfrog](https://github.com/achristmascarl/rainfrog), terminal database management tool | ~5k | 5 (5 High) | CVEs pending |
@@ -63,7 +63,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [urwid/urwid](https://github.com/urwid/urwid), Python console UI library | ~3k | 3 (2 High, 1 Medium) | CVEs pending |
 | [xyproto/algernon](https://github.com/xyproto/algernon), pure-Go web server with Lua scripting | ~3k | 4 (1 Critical, 3 High) | ✅ Patched in v1.17.6 |
 | [Cp0204/quark-auto-save](https://github.com/Cp0204/quark-auto-save), Quark cloud drive auto-save tool | ~2.3k | 2 (1 High, 1 Medium) | CVEs assigned |
-| [JuliusBrussee/cavekit](https://github.com/JuliusBrussee/cavekit), Claude Code build orchestration plugin | growing | 5 (3 Critical, 2 High) | CVEs pending |
+| [JuliusBrussee/cavekit](https://github.com/JuliusBrussee/cavekit), build orchestration plugin | growing | 5 (3 Critical, 2 High) | CVEs pending |
 
 ---
 
@@ -71,6 +71,13 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 
 | CVE | Project | Severity | Summary |
 |-----|---------|----------|---------|
+| [CVE-2026-9317](./nango/CVE-2026-9317.md) | nango | Critical | The runner executes JavaScript from anyone who reaches its port; the fix must be switched on |
+| [CVE-2026-9318](./tablib/CVE-2026-9318.md) | tablib | Medium | Stored XSS via sheet names in the HTML export of an imported workbook |
+| [CVE-2026-9323](./urwid/CVE-2026-9323.md) | urwid | Critical | Session IDs of the web display readable in /tmp and made with a weak generator, session hijacking |
+| [CVE-2026-10130](./queryweaver/CVE-2026-10130.md) | queryweaver | High | Signup with an existing email address returns a session for that account |
+| [CVE-2026-10142](./kafka-python/CVE-2026-10142.md) | kafka-python | High | Unchecked frame length lets a malicious broker exhaust memory or stall the client |
+| [CVE-2026-10143](./kafka-python/CVE-2026-10143.md) | kafka-python | High | Unlimited SCRAM iteration count lets a malicious broker freeze the client |
+| [CVE-2026-10144](./rsbuild/CVE-2026-10144.md) | rsbuild | High | Command injection on macOS through the server.open URL |
 | [CVE-2026-43981](./algernon/CVE-2026-43981.md) | algernon | High | Race condition in handle() shared LState, DoS under concurrent load |
 | [CVE-2026-43982](./algernon/CVE-2026-43982.md) | algernon | High | Path traversal file write via savein(), arbitrary write outside web root |
 | [CVE-2026-45228](./quark-auto-save/CVE-2026-45228.md) | quark-auto-save | Medium | Stored XSS via System Configuration (push_config keys) |
@@ -78,6 +85,29 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-47090](./claude-hud/CVE-2026-47090.md) | claude-hud | Low | Terminal injection via OSC 8 hyperlinks using unsanitized cwd/branchUrl values |
 | [CVE-2026-47091](./claude-hud/CVE-2026-47091.md) | claude-hud | Medium | Path traversal via transcript_path allows arbitrary local file read |
 | [CVE-2026-47092](./claude-hud/CVE-2026-47092.md) | claude-hud | High | COMSPEC env var hijacking leads to arbitrary command execution on Windows |
+| [CVE-2026-48546](./kana-dojo/CVE-2026-48546.md) | kana-dojo | High | Code execution in the issue workflow via messages.cjs |
+| [CVE-2026-48547](./kana-dojo/CVE-2026-48547.md) | kana-dojo | High | Command injection in the release workflow via patchNotesData.json |
+| [CVE-2026-49120](./medplum/CVE-2026-49120.md) | medplum | Medium | SSRF via FHIR Subscription endpoints lets a project member reach internal hosts |
+| [CVE-2026-50112](./cloudstack/CVE-2026-50112.md) | cloudstack | Critical (Apache rating) | Command execution on KVM hosts and SSRF via metalink templates |
+| [CVE-2026-53776](./perry/CVE-2026-53776.md) | perry | Critical | jwt.verify() accepts expired tokens because the expiry check is turned off |
+| [CVE-2026-53777](./perry/CVE-2026-53777.md) | perry | High | Path traversal in perry publish lets a malicious build server write files anywhere |
+| [CVE-2026-53779](./webp_server_go/CVE-2026-53779.md) | webp_server_go | High | Encoded backslash path traversal on Windows reads files outside the image folder |
+| [CVE-2026-53970](./zerobrew/CVE-2026-53970.md) | zerobrew | High | Source builds use resources and patches without checking their SHA-256 |
+| [CVE-2026-53975](./openchamber/CVE-2026-53975.md) | openchamber | Critical | Unauthenticated command execution via /api/fs/exec |
+| [CVE-2026-53976](./openchamber/CVE-2026-53976.md) | openchamber | Critical | Arbitrary file read via allowOutsideWorkspace |
+| [CVE-2026-53977](./openchamber/CVE-2026-53977.md) | openchamber | High | Unauthenticated server shutdown, even with a password set |
+| [CVE-2026-53980](./wish/CVE-2026-53980.md) | wish | High | Path traversal in the git middleware, access to repositories outside the served folder |
+| [CVE-2026-53983](./ground-station/CVE-2026-53983.md) | ground-station | Critical | Unauthenticated persistent blind SSRF via the orbital source URL |
+| [CVE-2026-53984](./ground-station/CVE-2026-53984.md) | ground-station | High | Unauthenticated database wipe and replacement via full_restore |
+| [CVE-2026-53985](./ground-station/CVE-2026-53985.md) | ground-station | High | Unauthenticated denial of service via the restart command |
+| [CVE-2026-53988](./dockhand/CVE-2026-53988.md) | dockhand | Critical | Git webhooks without a secret let anyone redeploy a stack, root on the host with push access |
+| [CVE-2026-53989](./dockhand/CVE-2026-53989.md) | dockhand | Medium | Open redirect in the OIDC login |
+| [CVE-2026-57510](./superplane/CVE-2026-57510.md) | superplane | High | Missing organization checks let a user read and change workflow runs of another organization |
+| [CVE-2026-57511](./superplane/CVE-2026-57511.md) | superplane | Medium | Line breaks in an event title inject headers into notification emails |
+| [CVE-2026-57530](./milkdown/CVE-2026-57530.md) | milkdown | Medium | Stored XSS via javascript: links |
+| [CVE-2026-57531](./milkdown/CVE-2026-57531.md) | milkdown | Medium | DOM XSS on paste in the emoji plugin |
+| [CVE-2026-58123](./hermes-webui/CVE-2026-58123.md) | hermes-webui | Critical | Unauthenticated shell access via the terminal API |
+| [CVE-2026-68745](./cloudstack/CVE-2026-68745.md) | cloudstack | Important (Apache rating) | SAML2 signature check skipped when the IdP has no certificate |
 | [CVE-2026-161556](./multica/CVE-2026-161556.md) | multica | Critical | HTML preview in Multica Desktop reads local files and steals the account token |
 | [CVE-2026-161557](./multica/CVE-2026-161557.md) | multica | High | Issue rerun gives a run the identity of the issue creator, which opens their private agents |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
