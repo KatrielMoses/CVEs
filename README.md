@@ -20,7 +20,7 @@ Open source projects are the backbone of a huge amount of software that people t
 
 I want to change that, at least a little. My audits are free, no strings attached, with one condition: the project has to be open source.
 
-When I audit a repo I go through the source code manually, looking for logic flaws, unsafe patterns, and vulnerabilities that can be chained into something serious. I write working proof-of-concept exploits for everything I find, report privately with full details, and work with the maintainer through to the fix. Once everything is patched and CVEs are assigned, I publish the advisories here.
+When I audit a repo I go through the source code manually, looking for logic flaws, unsafe patterns, and vulnerabilities that can be chained into something serious. I write working proof-of-concept exploits for everything I find, report privately with full details, and work with the maintainer through to the fix. Once the CVEs are public, I publish the writeups here.
 
 At the end of the audit, I also provide a certificate confirming that the project has been reviewed and that all identified vulnerabilities have been addressed, something maintainers can point to as proof that someone looked, found issues, and they got fixed.
 
