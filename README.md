@@ -2,7 +2,7 @@
 
 This is where I publish security advisories for vulnerabilities I find and responsibly disclose in open source projects.
 
-Every CVE here was found through manual source code auditing, reproduced with a working proof of concept, privately reported to the maintainer, and only published after a fix was released. No surprise drops, no drama. Just clean responsible disclosure.
+Every CVE here was found through manual source code auditing, reproduced with a working proof of concept, privately reported to the maintainer, and published once the CVE is public. If no fixed release exists yet, the writeup says so. No surprise drops, no drama. Just clean responsible disclosure.
 
 ---
 
@@ -126,4 +126,4 @@ I'll always respond. If the project is open source, I'll take it on.
 
 ---
 
-*All research is conducted on isolated local environments. No production systems are ever accessed. All disclosures follow a responsible disclosure process: reported privately to maintainers first, published only after fixes are released and CVEs are assigned.*
+*All research is conducted on isolated local environments. No production systems are ever accessed. All disclosures follow a responsible disclosure process: reported privately to maintainers first, published only after CVEs are assigned. Writeups for unfixed issues are marked.*
