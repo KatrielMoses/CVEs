@@ -111,6 +111,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-149782](./apscheduler/CVE-2026-149782.md) | apscheduler | High | Pickled jobs run code in the scheduler if an attacker can write to the job store, no fixed release yet |
 | [CVE-2026-161556](./multica/CVE-2026-161556.md) | multica | Critical | HTML preview in Multica Desktop reads local files and steals the account token |
 | [CVE-2026-161557](./multica/CVE-2026-161557.md) | multica | High | Issue rerun gives a run the identity of the issue creator, which opens their private agents |
+| [CVE-2026-162573](./effect/CVE-2026-162573.md) | effect | High | HTTP client sends credentials to the redirect target on another site; no fix for `@effect/platform` yet |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
 
 ---
