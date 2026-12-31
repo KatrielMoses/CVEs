@@ -2,7 +2,7 @@
 
 This is where I publish security advisories for vulnerabilities I find and responsibly disclose in open source projects.
 
-Every CVE here was found through manual source code auditing, reproduced with a working proof of concept, privately reported to the maintainer, and published once the CVE is public. If no fixed release exists yet, the writeup says so. No surprise drops, no drama. Just clean responsible disclosure.
+Every CVE here was found through manual source code auditing, reproduced with a working proof of concept, privately reported to the maintainer, and published once the CVE is public. If no fixed release exists yet, the writeup says so. A few findings were published without a CVE ID because the vendor did not reply before the 120-day disclosure deadline. They are listed in a separate table. No surprise drops, no drama. Just clean responsible disclosure.
 
 ---
 
@@ -120,6 +120,23 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 
 ---
 
+## Published after the disclosure deadline
+
+The vendors of these projects did not reply within 120 days. The findings have no CVE ID yet, and no fixed version exists as of 31 December 2026. Each writeup describes how to reduce the risk.
+
+| Writeup | Project | Type | Summary |
+|---------|---------|------|---------|
+| [Milvus Filter Expression Injection in ZepIris](./zepiris/milvus-expression-injection.md) | zepiris | CWE-943 | Quotes in the tenant or face ID change the Milvus filter: search across all tenants, delete all face records |
+| [Missing Authentication on the Face API of ZepIris](./zepiris/missing-authentication.md) | zepiris | CWE-306 | No login on the face API, so anyone who reaches it can replace the face of a registered person |
+| [Hardcoded MinIO Credentials in the ZepIris Deployment](./zepiris/hardcoded-minio-credentials.md) | zepiris | CWE-798 | Fixed MinIO password and a public port give access to all stored face photos |
+| [Code Execution Through Model Files in ZepIris](./zepiris/torch-load-deserialization.md) | zepiris | CWE-502 | A model file from the Hugging Face Hub runs code in the inference service |
+| [Milvus Database of ZepIris Open to the Network Without a Login](./zepiris/unauthenticated-milvus-port.md) | zepiris | CWE-306 | The Milvus database with all face vectors is open to the network without a login |
+| [Unauthenticated Java Deserialization in the CatBoost Training Driver](./catboost/trainingdriver-deserialization.md) | catboost | CWE-502 | The Spark training driver deserializes Java objects from any network client |
+| [Java Deserialization of Pool Files in CatBoost for Spark](./catboost/poolreader-deserialization.md) | catboost | CWE-502 | A changed pool folder makes the Spark driver deserialize an attacker's Java object |
+| [SSH Host Key Not Checked by the Built-in Git Client of Semaphore UI](./semaphore/ssh-host-key-verification.md) | semaphore | CWE-322 | The `go_git` client accepts any SSH host key, so an attacker on the network can replace the repository |
+
+---
+
 ## Get in touch
 
 If you maintain or contribute to an open source project and want it audited, just reach out. It costs nothing and the worst case is you get a clean bill of health.
@@ -131,4 +148,4 @@ I'll always respond. If the project is open source, I'll take it on.
 
 ---
 
-*All research is conducted on isolated local environments. No production systems are ever accessed. All disclosures follow a responsible disclosure process: reported privately to maintainers first, published only after CVEs are assigned. Writeups for unfixed issues are marked.*
+*All research is conducted on isolated local environments. No production systems are ever accessed. All disclosures follow a responsible disclosure process: reported privately to maintainers first, published only after CVEs are assigned, or after a 120-day disclosure deadline passed without a fix. Writeups for unfixed issues are marked.*
