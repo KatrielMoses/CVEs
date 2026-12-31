@@ -113,6 +113,9 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-161557](./multica/CVE-2026-161557.md) | multica | High | Issue rerun gives a run the identity of the issue creator, which opens their private agents |
 | [CVE-2026-162573](./effect/CVE-2026-162573.md) | effect | High | HTTP client sends credentials to the redirect target on another site; no fix for `@effect/platform` yet |
 | [CVE-2026-162888](./semaphore/CVE-2026-162888.md) | semaphore | Critical | LDAP over TLS accepts any certificate, so an attacker on the network can read passwords and forge logins |
+| [CVE-2026-162889](./stremio-web/CVE-2026-162889.md) | stremio-web | Medium | A link replaces the streaming server without a question |
+| [CVE-2026-162903](./univer/CVE-2026-162903.md) | univer | Medium | Pasted `javascript:` links are stored in sheets |
+| [CVE-2026-162904](./univer/CVE-2026-162904.md) | univer | Medium | Prototype pollution in `Tools.deepMerge()` |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
 
 ---
