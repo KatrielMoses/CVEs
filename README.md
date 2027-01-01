@@ -116,6 +116,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-162889](./stremio-web/CVE-2026-162889.md) | stremio-web | Medium | A link replaces the streaming server without a question |
 | [CVE-2026-162903](./univer/CVE-2026-162903.md) | univer | Medium | Pasted `javascript:` links are stored in sheets |
 | [CVE-2026-162904](./univer/CVE-2026-162904.md) | univer | Medium | Prototype pollution in `Tools.deepMerge()` |
+| [CVE-2026-163907](./hyscribe/CVE-2026-163907.md) | hyscribe | High | Long slug lists in the REST API keep all CPU cores busy, unauthenticated denial of service |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
 
 ---
