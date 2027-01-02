@@ -107,6 +107,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-57530](./milkdown/CVE-2026-57530.md) | milkdown | Medium | Stored XSS via javascript: links |
 | [CVE-2026-57531](./milkdown/CVE-2026-57531.md) | milkdown | Medium | DOM XSS on paste in the emoji plugin |
 | [CVE-2026-58123](./hermes-webui/CVE-2026-58123.md) | hermes-webui | Critical | Unauthenticated shell access via the terminal API |
+| [CVE-2026-61397](./cloudstack/CVE-2026-61397.md) | cloudstack | Critical (Apache rating) | Google login shares one token between requests, so an attacker reads the e-mail address of another user and passes the login check |
 | [CVE-2026-68745](./cloudstack/CVE-2026-68745.md) | cloudstack | Important (Apache rating) | SAML2 signature check skipped when the IdP has no certificate |
 | [CVE-2026-149782](./apscheduler/CVE-2026-149782.md) | apscheduler | High | Pickled jobs run code in the scheduler if an attacker can write to the job store, no fixed release yet |
 | [CVE-2026-161556](./multica/CVE-2026-161556.md) | multica | Critical | HTML preview in Multica Desktop reads local files and steals the account token |
@@ -114,6 +115,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-162573](./effect/CVE-2026-162573.md) | effect | High | HTTP client sends credentials to the redirect target on another site; no fix for `@effect/platform` yet |
 | [CVE-2026-162888](./semaphore/CVE-2026-162888.md) | semaphore | Critical | LDAP over TLS accepts any certificate, so an attacker on the network can read passwords and forge logins |
 | [CVE-2026-162889](./stremio-web/CVE-2026-162889.md) | stremio-web | Medium | A link replaces the streaming server without a question |
+| [CVE-2026-162890](./eventyay/CVE-2026-162890.md) | eventyay | Medium | SSRF in the chat link preview; a second bug kept it out of reach in the affected commits |
 | [CVE-2026-162903](./univer/CVE-2026-162903.md) | univer | Medium | Pasted `javascript:` links are stored in sheets |
 | [CVE-2026-162904](./univer/CVE-2026-162904.md) | univer | Medium | Prototype pollution in `Tools.deepMerge()` |
 | [CVE-2026-163907](./hyscribe/CVE-2026-163907.md) | hyscribe | High | Long slug lists in the REST API keep all CPU cores busy, unauthenticated denial of service |
