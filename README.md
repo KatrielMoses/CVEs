@@ -117,6 +117,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [CVE-2026-162903](./univer/CVE-2026-162903.md) | univer | Medium | Pasted `javascript:` links are stored in sheets |
 | [CVE-2026-162904](./univer/CVE-2026-162904.md) | univer | Medium | Prototype pollution in `Tools.deepMerge()` |
 | [CVE-2026-163907](./hyscribe/CVE-2026-163907.md) | hyscribe | High | Long slug lists in the REST API keep all CPU cores busy, unauthenticated denial of service |
+| [CVE-2026-163997](./scrapy/CVE-2026-163997.md) | scrapy | High | A redirected robots.txt makes requests wait forever, so one website stops the whole crawl; no fixed release yet |
 | More coming soon | | | ~13 CVEs currently in the assignment pipeline across the projects above |
 
 ---
