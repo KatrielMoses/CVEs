@@ -61,7 +61,7 @@ The whole process is collaborative. I'm not here to embarrass anyone, I'm here t
 | [xubiaolin/docker-zerotier-planet](https://github.com/xubiaolin/docker-zerotier-planet), self-hosted ZeroTier planet server | ~3.9k | 5 (1 Critical, 4 High) | CVEs pending |
 | [Fredolx/open-tv](https://github.com/Fredolx/open-tv), cross-platform IPTV app | ~3.5k | 6 (1 Critical, 1 High, 4 Medium) | CVEs pending |
 | [urwid/urwid](https://github.com/urwid/urwid), Python console UI library | ~3k | 3 (2 High, 1 Medium) | CVEs pending |
-| [xyproto/algernon](https://github.com/xyproto/algernon), pure-Go web server with Lua scripting | ~3k | 4 (1 Critical, 3 High) | ✅ Patched in v1.17.6 |
+| [xyproto/algernon](https://github.com/xyproto/algernon), pure-Go web server with Lua scripting | ~3k | 4 (1 Critical, 3 High) | ✅ Patched in v1.17.6, CVE-2026-43982 in v1.18.0 |
 | [Cp0204/quark-auto-save](https://github.com/Cp0204/quark-auto-save), Quark cloud drive auto-save tool | ~2.3k | 2 (1 High, 1 Medium) | CVEs assigned |
 | [JuliusBrussee/cavekit](https://github.com/JuliusBrussee/cavekit), build orchestration plugin | growing | 5 (3 Critical, 2 High) | CVEs pending |
 
